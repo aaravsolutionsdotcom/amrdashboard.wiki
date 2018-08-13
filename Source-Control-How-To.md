@@ -12,11 +12,14 @@ When you finish the work. Do the following to merge with develop branch.
 
     git pull your-feature-name
     git checkout your-feature-name
-Do your changes, add/commit the files
+Do your changes, add/commit the files.
+
     git add
     git commit
+
 Then push 
-    git push origin your-feature-name
+    
+     git push origin your-feature-name
 
 Login to github account and create a new pull request.
 
