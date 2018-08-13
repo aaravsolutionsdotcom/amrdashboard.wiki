@@ -1,6 +1,7 @@
 Source Control Practices for Billing project.
 Developers working on the billing project should strictly follow the following procedure while adding new features or making code changes.
 
+    git clone <url>
 Before you start adding any new file or edit existing file. Do create your own branch called feature branch as explained below.
 
     git checkout -b your-feature-name
