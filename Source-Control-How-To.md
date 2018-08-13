@@ -3,24 +3,24 @@ Developers working on the billing project should strictly follow the following p
 
 Before you start adding any new file or edit existing file. Do create your own branch called feature branch as explained below.
 
-git checkout -b your-feature-name develop
+git checkout -b your-feature-name
 
     your-feature-name is the name of your branch (name after what you are doing)
 
 then start adding, committing files as usual.
 When you finish the work. Do the following to merge with develop branch.
 
-git pull origin develop
+git pull your-feature-name
 
-git checkout develop
+git checkout your-feature-name
+Do your changes, add/commit the files
+git add
+git commit
+Then push 
+git push origin your-feature-name
 
-git merge your-feature-name
+Login to github account and create a new pull request.
 
-git push
 
-    Merges your code with main development branch so others can see your changes.
-
-git branch -d your-feature-name
-
-    Removes your branch (it is no longer needed after you finish the work on a specific task)
+    
 
